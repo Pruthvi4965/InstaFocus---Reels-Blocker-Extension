@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "InstaFocus - Reels Blocker",
+  "version": "1.0.2",
+  "description": "Removes Instagram distractions. Only allows access to Profile and Saved content.",
+  "permissions": ["activeTab"],
+  
+  "icons": {
+    "16": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  },
+
+  "action": {
+    "default_icon": {
+      "16": "icon.png",
+      "48": "icon.png",
+      "128": "icon.png"
+    }
+  },
+
+  "content_scripts": [
+    {
+      "matches": ["*://www.instagram.com/*"],
+      "css": ["styles.css"],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    }
+  ]
+}

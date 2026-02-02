@@ -1,0 +1,26 @@
+/* --- HIDE SIDEBAR DISTRACTIONS --- */
+
+/* Hide the "Home" button */
+a[href="/"] {
+    display: none !important;
+}
+
+/* Hide the "Search" / "Explore" button */
+a[href="/explore/"] {
+    display: none !important;
+}
+
+/* Hide the "Reels" button */
+a[href="/reels/"] {
+    display: none !important;
+}
+
+/* --- HIDE MAIN FEED --- */
+/* This hides the infinite scroll feed on the homepage */
+/* We target the main role on the homepage specifically */
+body._a3wf div[role="main"] > section > div > div:not(:last-child) {
+    display: none !important;
+}
+
+/* Fallback: If on homepage, just hide the whole main section until they navigate away */
+/* Note: This is handled better in JS, but this is a CSS safety net */
